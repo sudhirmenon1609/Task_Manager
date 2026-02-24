@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager - Sprint 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Task Manager - Sprint 2</h1>
+
+        <!-- Task Form -->
+        <div class="form-section">
+            <input type="text" id="name" placeholder="Task Name">
+            <input type="text" id="description" placeholder="Description">
+            <input type="text" id="assignedTo" placeholder="Assigned To">
+            <input type="date" id="dueDate">
+
+            <select id="status">
+                <option value="To Do">To Do</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Review">Review</option>
+                <option value="Done">Done</option>
+            </select>
+
+            <button id="addTaskBtn">Add Task</button>
+        </div>
+
+        <!-- Task Display Area -->
+        <div id="tasksList" class="tasks-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
